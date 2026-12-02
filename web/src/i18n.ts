@@ -1,0 +1,31 @@
+export type Lang='uz'|'ru'|'en';
+// Her anahtar: [UZ, RU, EN]
+const d:Record<string,[string,string,string]>={
+home:['Bosh sahifa','Главная','Home'],shop:['Do‘kon','Магазин','Shop'],custom:['Buyurtma asosida','Индивидуальный заказ','Custom Order'],
+academy:['Akademiya haqida','Об академии','About the Academy'],contact:['Aloqa','Контакты','Contact'],order:['Buyurtma berish','Заказать','Place an order'],
+model:['Model: Alina Valer','Модель: Алина Валер','Model: Alina Valer'],city:['Toshkent, O‘zbekiston','Ташкент, Узбекистан','Tashkent, Uzbekistan'],
+aboutL:['The','The','The'],aboutK:['academy','academy','academy'],
+role:['Asoschi va ustoz','Основатель и мастер','Founder & master'],
+quote:['Har bir buyum — qalb bilan tikilgan.','Каждая вещь сшита с душой.','Every piece is sewn with heart.'],
+p1:['Naimakhan 10 yildan ortiq vaqt davomida qo‘lda tikilgan bosh kiyimlar yaratadi.','Наймахан более 10 лет создаёт головные уборы ручной работы.','Naimakhan has created handmade headwear for over 10 years.'],
+p2:['Akademiyada ustalik sirlarini o‘rgatamiz.','В академии мы делимся секретами мастерства.','At the academy we share the secrets of the craft.'],
+dirs:['Asosiy yo‘nalishlar','Основные направления','Main directions'],soon:['tez orada','скоро','coming soon'],
+expL:['Our','Наш','Our'],expK:['experience','опыт','experience'],
+f1:['10+ yillik tajriba','10+ лет опыта','10+ years of experience'],f2:['Har bir buyum qo‘lda tikiladi','Всё сшито вручную','Every piece is hand-sewn'],
+f3:['Individual buyurtma asosida','Под индивидуальный заказ','Made to individual order'],f4:['Butun dunyoga yetkazib berish','Доставка по всему миру','Worldwide delivery'],
+f5:['7 xil kategoriya','7 разных категорий','7 different categories'],
+colL:['Our','Наши','Our'],colK:['collections','коллекции','collections'],all:['Barcha mahsulotlar','Все товары','All products'],
+cats:['Kategoriyalar','Категории','Categories'],follow:['Bizni kuzating','Подписывайтесь','Follow us'],
+touch:['Bog‘lanamiz','Свяжемся','Let’s get in touch'],touchP:['Individual buyurtma yoki savol uchun bizga yozing','Для индивидуального заказа или вопроса напишите нам','For a custom order or any question, write to us'],
+tg:['Telegram orqali yozing','Написать в Telegram','Write on Telegram'],rights:['© 2026 LadyKhanUz by Naimakhan. Barcha huquqlar himoyalangan.','© 2026 LadyKhanUz by Naimakhan. Все права защищены.','© 2026 LadyKhanUz by Naimakhan. All rights reserved.'],
+sort:['Saralash','Сортировка','Sort'],low:['Arzon','Дешевле','Price: low'],high:['Qimmat','Дороже','Price: high'],allc:['Hammasi','Все','All'],
+add:['Savatga','В корзину','Add to cart'],cm:['Maxsus buyurtma','Заказать на заказ','Order custom-made'],cart:['Savat','Корзина','Cart'],
+empty:['Savat bo‘sh','Корзина пуста','Your cart is empty'],total:['Jami','Итого','Total'],checkout:['Rasmiylashtirish','Оформление','Checkout'],
+name:['Ism','Имя','Name'],phone:['Telefon','Телефон','Phone'],country:['Davlat','Страна','Country'],cityF:['Shahar','Город','City'],address:['Manzil','Адрес','Address'],comment:['Izoh','Комментарий','Comment'],
+send:['Yuborish (demo)','Отправить (демо)','Send (demo)'],uiOnly:['Demo: ma’lumot yuborilmaydi.','Демо: данные не отправляются.','Demo: nothing is submitted.'],
+item:['Buyum turi','Тип изделия','Item type'],color:['Rang','Цвет','Color'],fabric:['Mato','Ткань','Fabric'],meas:['O‘lchamlar','Мерки','Measurements'],
+photo:['Namuna rasm','Фото-референс','Reference photo'],tgu:['Telegram username','Telegram username','Telegram username'],notes:['Izohlar','Заметки','Notes'],
+story:['Brend tarixi','История бренда','Brand story'],process:['Qo‘lda tikish jarayoni','Процесс ручной работы','The handmade process'],timeline:['10 yillik yo‘l','10 лет пути','10-year timeline'],
+deliver:['Butun dunyoga yetkazamiz','Доставляем по миру','We deliver worldwide'],founder:['Asoschi: Naimakhan','Основатель: Наймахан','Founder: Naimakhan'],
+steps:['Eskiz|Tanlov: mato|Qo‘lda tikish|Bezak|Yetkazish','Эскиз|Выбор ткани|Ручной пошив|Декор|Доставка','Sketch|Fabric choice|Hand sewing|Embellishing|Delivery']};
+export const tr=(l:Lang,k:string)=>{const i=l==='uz'?0:l==='ru'?1:2;return d[k]?.[i]??k;};
